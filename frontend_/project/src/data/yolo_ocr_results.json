@@ -1,0 +1,48 @@
+{
+  "model": "illustrative demo fixture",
+  "checkpoint": "local smoke-test checkpoint (not included)",
+  "easyocr_version": "not applicable to scripted demo",
+  "timestamp": "demo fixture",
+  "cameras": {
+    "CAM-01": {
+      "plate_detected": true,
+      "yolo_confidence": 0.9669,
+      "bbox_normalized": {
+        "x": 0.2734,
+        "y": 0.7332,
+        "width": 0.3633,
+        "height": 0.148
+      },
+      "bbox_pixels": [
+        295,
+        555,
+        687,
+        667
+      ],
+      "ocr_text": "DEMO-VEHICLE-01",
+      "ocr_confidence": 0.9833,
+      "ocr_regions": 1
+    },
+    "CAM-02": {
+      "plate_detected": true,
+      "yolo_confidence": 0.9532,
+      "bbox_normalized": {
+        "x": 0.4422,
+        "y": 0.2648,
+        "width": 0.274,
+        "height": 0.1213
+      },
+      "bbox_pixels": [
+        849,
+        286,
+        1375,
+        417
+      ],
+      "ocr_text": "DEMO-VEHICLE-01",
+      "ocr_confidence": 0.601,
+      "ocr_regions": 1
+    }
+  }
+}
+
+

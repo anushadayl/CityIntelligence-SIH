@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0B0C0E;
+  color: #EEEAE1;
+  font-family: 'IBM Plex Sans', -apple-system, 'Segoe UI', sans-serif;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: #26292D; border-radius: 3px; }
+
+.font-data { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+
+@keyframes dotPulse { 0% { transform: scale(1); opacity: 0.6; } 100% { transform: scale(2.4); opacity: 0; } }
+.dot-pulse { animation: dotPulse 1.6s ease-out infinite; }
+
+@keyframes mapPulse { 0% { r: 6; opacity: 0.9; } 100% { r: 20; opacity: 0; } }
+.map-pulse { animation: mapPulse 1.8s ease-out infinite; }
+
+@keyframes fadeInBox {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes rowEnter {
+  from { opacity: 0; transform: translateY(-6px); background: rgba(232,147,61,0.14); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.row-enter { animation: rowEnter 0.5s ease-out; }

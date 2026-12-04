@@ -1,0 +1,26 @@
+# SIH26127 — Python dependencies (backend + ML)
+#
+# Install in groups. The API skeleton only needs Group 1. The detection/OCR
+# stack (Group 2) is heavy (torch + EasyOCR ~2GB) — install it only when you
+# are ready to run real inference or training. ml/data_prep/voc_to_yolo.py
+# itself uses only the Python standard library and needs no install.
+
+# --- Group 1: core backend (run the API skeleton) -------------------------
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29,<1.0
+python-multipart>=0.0.9     # FastAPI multipart/form-data upload support
+pydantic>=2.6,<3.0
+
+# --- Group 2: detection + OCR (heavy; wire in real inference later) --------
+ultralytics>=8.2,<9.0       # YOLO vehicle + plate detection
+easyocr>=1.7,<2.0           # OCR for reading plate crops
+opencv-python>=4.9,<5.0     # frame decoding / preprocessing
+
+# --- Group 3: data prep + training (ml/ area; optional) --------------------
+pyyaml>=6.0                 # reading/writing data.yaml (script works without it)
+numpy>=1.24,<2.0
+
+# --- Run the core group: ---------------------------------------------------
+#   pip install -r requirements.txt            (everything — NOT recommended yet)
+#   pip install "fastapi>=0.110,<1.0" "uvicorn[standard]>=0.29,<1.0" \
+#               "python-multipart>=0.0.9" "pydantic>=2.6,<3.0"           (core only)

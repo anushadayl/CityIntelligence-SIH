@@ -1,6 +1,6 @@
 # City Intelligence — Smart India Hackathon
 
-City Intelligence is a multi-camera traffic-monitoring prototype prepared for Smart India Hackathon (SIH). The project was selected by our college for the SIH presentation round. It brings a React dashboard together with an optional FastAPI service and YOLO/EasyOCR inference pipeline for vehicle and number-plate events.
+City Intelligence is a team-built multi-camera traffic-monitoring prototype prepared for Smart India Hackathon (SIH). The project was selected by our college for the SIH presentation round. It brings a React dashboard together with an optional FastAPI service and YOLO/EasyOCR inference pipeline for vehicle and number-plate events.
 
 ## What is in this repository
 
@@ -42,4 +42,3 @@ To enable frame inference, set `AI_ENGINE_MODEL_PATH` to a compatible local YOLO
 ## Current scope
 
 This repository documents a college-selected SIH presentation prototype. It is not represented as a deployed city system. The included frontend demo uses scripted events, and the live frontend-to-backend connection still needs integration. Real inference depends on compatible trained weights and local model setup.
-
